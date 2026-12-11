@@ -1,0 +1,4 @@
+relate-db>=1.6          # imported as `relate`
+mcp[cli]>=1.2,<2        # code uses mcp.server.fastmcp (v1 API); v2 renames it
+openai>=1.50            # OpenAI-compatible client, used by agent.py for OpenRouter
+python-dotenv>=1.0
